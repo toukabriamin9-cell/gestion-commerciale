@@ -9,8 +9,8 @@ def calculer_tva(montant_ht, taux_tva):
     if montant_ht < 0 or taux_tva < 0:
         raise ValueError("Les valeurs doivent etre positives")
     montant_tva = montant_ht * taux_tva / 100
-    return round(montant_tva, 2)
 
+return round(montant_tva, 2)
 
 def calculer_interets(capital, taux, duree):
     if capital < 0 or taux < 0 or duree < 0:
