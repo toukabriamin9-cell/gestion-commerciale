@@ -8,8 +8,8 @@ def calculer_marge(prix_vente, prix_achat):
 def calculer_tva(montant_ht, taux_tva):
     if montant_ht < 0 or taux_tva < 0:
         raise ValueError("Les valeurs doivent etre positives")
-    return montant_ht * taux_tva / 100
-
+    montant_tva = montant_ht * taux_tva / 100
+    return round(montant_tva, 1)
 
 def calculer_interets(capital, taux, duree):
     if capital < 0 or taux < 0 or duree < 0:
