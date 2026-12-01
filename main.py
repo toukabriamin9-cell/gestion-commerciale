@@ -17,9 +17,17 @@ def afficher_menu():
 
 
 while True:
-    afficher_menu()
-
-    choix = input("Votre choix : ")
+def afficher_menu():
+    print("\n" + "=" * 40)
+    print("       BOITE A OUTILS COMMERCIALE")
+    print("=" * 40)
+    print("1. Calcul de la marge commerciale")
+    print("2. Calcul de la TVA")
+    print("3. Calcul des interets")
+    print("4. Calcul du total des ventes")
+    print("5. Quitter")
+    print("=" * 40)
+        choix = input("Votre choix : ")
 
     if choix == "1":
         prix_achat = float(input("Prix d'achat : "))
